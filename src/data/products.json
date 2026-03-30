@@ -1,0 +1,130 @@
+[
+    {
+        "id": 1,
+        "name": "ResumeBoost Pro",
+        "description": "AI-powered resume builder with ATS optimization. Create stunning, job-winning resumes in minutes.",
+        "price": 49,
+        "period": "one-time",
+        "tag": "Popular",
+        "tagType": "popular",
+        "features": [
+            "100+ templates",
+            "ATS optimization",
+            "Export to PDF",
+            "AI suggestions"
+        ],
+        "icon": "/assets/products/writing_2327400 1.png"
+    },
+    {
+        "id": 2,
+        "name": "DesignKit Studio",
+        "description": "Complete design toolkit for creating logos, banners, and marketing materials with drag-and-drop ease.",
+        "price": 29,
+        "period": "monthly",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "500+ design assets",
+            "Brand kit builder",
+            "Cloud storage",
+            "Team collaboration"
+        ],
+        "icon": "/assets/products/design-tool.png"
+    },
+    {
+        "id": 3,
+        "name": "SocialPilot Manager",
+        "description": "Schedule, analyze, and grow your social media presence across all major platforms from one dashboard.",
+        "price": 19,
+        "period": "monthly",
+        "tag": "New",
+        "tagType": "new",
+        "features": [
+            "Multi-platform posting",
+            "Analytics dashboard",
+            "Content calendar",
+            "Auto-scheduling"
+        ],
+        "icon": "/assets/products/social-media.png"
+    },
+    {
+        "id": 4,
+        "name": "ShopEngine Builder",
+        "description": "Build and manage your online store with powerful e-commerce tools, payment processing, and inventory management.",
+        "price": 99,
+        "period": "yearly",
+        "tag": "Popular",
+        "tagType": "popular",
+        "features": [
+            "Drag-and-drop store builder",
+            "Payment gateway integration",
+            "Inventory tracking",
+            "SEO tools"
+        ],
+        "icon": "/assets/products/shopping-cart.png"
+    },
+    {
+        "id": 5,
+        "name": "PortfolioMax",
+        "description": "Create beautiful portfolio websites to showcase your work. Perfect for designers, developers, and creatives.",
+        "price": 39,
+        "period": "one-time",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "20+ portfolio layouts",
+            "Custom domains",
+            "Contact forms",
+            "Analytics"
+        ],
+        "icon": "/assets/products/portfolio.png"
+    },
+    {
+        "id": 6,
+        "name": "TaskFlow Operations",
+        "description": "Streamline your team's workflow with project management, task tracking, and real-time collaboration tools.",
+        "price": 15,
+        "period": "monthly",
+        "tag": "New",
+        "tagType": "new",
+        "features": [
+            "Kanban boards",
+            "Time tracking",
+            "Team chat",
+            "File sharing"
+        ],
+        "icon": "/assets/products/operation.png"
+    },
+    {
+        "id": 7,
+        "name": "LaunchPad Deployer",
+        "description": "Deploy your web apps and sites with one click. Automatic SSL, CDN, and CI/CD pipeline included.",
+        "price": 199,
+        "period": "yearly",
+        "tag": "Popular",
+        "tagType": "popular",
+        "features": [
+            "One-click deploy",
+            "Auto SSL certificates",
+            "Global CDN",
+            "CI/CD pipelines"
+        ],
+        "icon": "/assets/rocket.png"
+    },
+    {
+        "id": 8,
+        "name": "ContentForge Writer",
+        "description": "AI writing assistant that helps you create blog posts, marketing copy, and social media content effortlessly.",
+        "price": 25,
+        "period": "monthly",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "AI content generation",
+            "SEO optimization",
+            "Plagiarism checker",
+            "Multi-language support"
+        ],
+        "icon": "/assets/products/writing_2327400 1.png"
+    }
+]
