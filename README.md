@@ -35,38 +35,6 @@ Beautifully designed with gradient accents, hover animations, and micro-interact
 ### ⚡ Dynamic Product Showcase
 Browse 8 curated digital tools displayed in a clean 3-column grid. Each product card features an icon, tag badge, description, pricing, feature list, and an interactive Buy Now button with instant feedback.
 
----
 
-## 🚀 Getting Started
 
-```bash
-# Clone the repository
-git 
-
-# Navigate to project directory
-cd digitools-platform
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
----
-
-## 📸 Preview
-
-### Sections Included
-- 🧭 **Navbar** — Sticky navigation with cart count badge  
-- 🎯 **Banner** — Hero section with CTA buttons  
-- 📊 **Stats** — Key platform metrics  
-- 📦 **Products** — 3-column product grid with toggle to Cart view  
-- 🪜 **Steps** — How it works guide  
-- 💰 **Pricing** — 3-tier pricing plans  
-- 🦶 **Footer** — Links, newsletter, and socials  
-
----
 
